@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="section narrow">
+  <h2 class="section-title">Join the Club</h2>
+  <form method="POST" class="form-card">
+    <label>Name</label>
+    <input name="name" required placeholder="Your name">
+    <label>Email</label>
+    <input name="email" type="email" required placeholder="you@example.com">
+    <label>Message (optional)</label>
+    <textarea name="message" rows="4" placeholder="Tell us why you want to join"></textarea>
+    <button class="cta" type="submit">Register</button>
+  </form>
+</section>
+{% endblock %}

@@ -1,0 +1,87 @@
+:root{
+  --bg:#071023;
+  --panel:#081826;
+  --muted:#93a3b0;
+  --neon:#43f6c9;
+  --accent:#3ee0ff;
+  --glass: rgba(255,255,255,0.04);
+  --radius:14px;
+  font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(67,246,201,0.03), transparent),
+              linear-gradient(180deg, #02101a 0%, #071023 60%);
+  color:#e6f7f4;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+}
+
+/* container */
+.container{max-width:1100px;margin:0 auto;padding:28px}
+
+/* navbar */
+.nav-wrap{background:transparent;position:sticky;top:0;z-index:50;padding:12px 0}
+.nav-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:40px;height:40px;object-fit:cover;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.5)}
+.brand-text{font-weight:600;color:var(--neon);letter-spacing:0.2px}
+nav a{color:rgba(230,247,244,0.85);text-decoration:none;margin-left:18px;padding:8px 10px;border-radius:8px}
+nav a:hover{background:rgba(255,255,255,0.02)}
+.btn-outline{border:1px solid rgba(67,246,201,0.18);padding:8px 12px;color:var(--neon)}
+
+/* flash */
+.flash{padding:10px;border-radius:10px;margin-bottom:16px;background:linear-gradient(90deg, rgba(67,246,201,0.06), rgba(62,224,255,0.03));color:var(--neon)}
+
+/* hero */
+.hero{padding:80px 0;display:flex;align-items:center;justify-content:center}
+.hero-inner{text-align:center;padding:48px;border-radius:18px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));box-shadow: 0 10px 40px rgba(4,10,20,0.6)}
+.badge{display:inline-block;padding:8px 14px;border-radius:999px;border:1px solid rgba(67,246,201,0.06);color:var(--muted);margin-bottom:18px}
+.title{font-size:64px;margin:6px 0;line-height:0.9}
+.title .thin{font-weight:600;opacity:0.85;color:#eafdf8}
+.title .neon{color:var(--neon);font-weight:700;text-shadow:0 8px 30px rgba(67,246,201,0.12)}
+.subtitle{font-size:20px;margin-bottom:10px;color:var(--neon);opacity:0.95}
+.lead{max-width:760px;margin:18px auto;color:var(--muted);font-size:18px}
+
+/* hero CTA */
+.hero-actions{display:flex;gap:18px;justify-content:center;margin-top:22px}
+.cta{background:linear-gradient(90deg,var(--neon),var(--accent));color:#001515;padding:12px 28px;border-radius:999px;text-decoration:none;font-weight:600;box-shadow:0 8px 30px rgba(67,246,201,0.08)}
+.cta-outline{border:2px solid rgba(67,246,201,0.18);padding:10px 24px;border-radius:999px;color:var(--neon);text-decoration:none;font-weight:600}
+
+/* sections and cards */
+.section{padding:36px 0}
+.section-title{font-size:28px;margin-bottom:18px;color:#e8fff9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--panel);padding:18px;border-radius:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.02), 0 6px 18px rgba(0,0,0,0.5)}
+.card h3{margin:0 0 6px 0}
+.muted{color:var(--muted);font-size:14px}
+.pre{overflow:auto}
+
+/* forms */
+.form-card{display:flex;flex-direction:column;gap:12px;background:var(--panel);padding:18px;border-radius:12px}
+input, textarea{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:10px;border-radius:8px;color:inherit}
+label{font-size:13px;color:var(--muted)}
+.narrow{max-width:640px;margin:0 auto}
+
+/* code block style */
+.code{background:#031017;padding:10px;border-radius:8px;overflow:auto;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace}
+
+/* small buttons & utilities */
+.btn-row{display:flex;gap:10px;margin-top:12px}
+.small-btn{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:8px;cursor:pointer;color:var(--neon)}
+.small-btn:hover{transform:translateY(-2px)}
+
+/* footer */
+.footer{border-top:1px solid rgba(255,255,255,0.02);padding:18px 0;margin-top:36px;opacity:0.9;display:flex;justify-content:center}
+.footer .socials a{margin-left:12px;color:var(--muted);text-decoration:none}
+
+/* responsiveness */
+@media (max-width:720px){
+  .title{font-size:32px}
+  nav{display:none}
+  .nav-inner{justify-content:space-between}
+  .container{padding:18px}
+}

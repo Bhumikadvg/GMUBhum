@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="hero-inner">
+    <div class="badge">G M University</div>
+    <h1 class="title"><span class="thin">GMU</span> <span class="neon">Coding Club</span></h1>
+    <p class="subtitle">Build. Code. Innovate.</p>
+    <p class="lead">Join the premier coding community at GMU. Learn, build, and innovate with passionate developers shaping the future of technology.</p>
+
+    <div class="hero-actions">
+      <a href="{{ url_for('contact') }}" class="cta">Join Now →</a>
+      <a href="{{ url_for('events') }}" class="cta-outline">View Events ⚡</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
